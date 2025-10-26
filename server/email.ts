@@ -14,17 +14,17 @@ const createTransporter = () => {
 };
 
 export async function sendContactEmail(submission: InsertContact) {
-  const submissionTypeText = {
+  const submissionTypeText: Record<string, string> = {
     partner: "Partnership Request",
     volunteer: "Volunteer Application",
     contact: "Contact Form",
   };
 
-  const emailSubject = `New ${submissionTypeText[submission.submissionType]} from ${submission.name}`;
+  const emailSubject = `New ${submissionTypeText[submission.submissionType] || "Submission"} from ${submission.name}`;
 
   let emailBody = `
     <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto;">
-      <h2 style="color: #053003;">New ${submissionTypeText[submission.submissionType]}</h2>
+      <h2 style="color: #053003;">New ${submissionTypeText[submission.submissionType] || "Submission"}</h2>
       <p><strong>Name:</strong> ${submission.name}</p>
       <p><strong>Email:</strong> ${submission.email}</p>
   `;
