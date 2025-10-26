@@ -1,0 +1,118 @@
+Prompt for Wholegreen Foundation Landing Page
+
+Create a clean, modern, and emotionally engaging landing page for Wholegreen Foundation — a non-governmental, non-political organization empowering underserved and rural communities through technology and craft skills.
+
+Use brand colors #053003, #6f9e05, and #d2fec9, with a warm, natural, borderless layout (no boxes or borders). Use Poppins or Inter from Google Fonts. The layout should be fully responsive and mobile-friendly, with smooth scrolling between sections.
+
+Page Structure
+Header
+
+Foundation Name: Wholegreen Foundation
+
+Tagline: "Empowering the Underserved, One Skill at a Time"
+
+Buttons: Join Us, Donate, Partner With Us
+
+Our Mission
+
+Bridge the gap between potential and opportunity through technology and craft training, ensuring that no one ever has to say, “I had no one to help me.”
+
+Our Operational Model
+
+Showcase the 5 Pillars of Operation using icons and brief text:
+
+Community Hubs
+
+Skill Empowerment
+
+Local Partnerships
+
+Mentorship
+
+Youth Events
+
+Youth Event – “Flipping the Margin”
+
+Explain that Flipping the Margin is Wholegreen Foundation’s 2025 empowerment initiative, focused on equipping young people with purpose, digital and craft skills, and direction for the future.
+
+Funding Needs Table (clean, no grid borders):
+
+Item	Amount
+Event Hall & Decoration	₦400,000
+Logistics for 4 Speakers	₦200,000
+Refreshment	₦150,000
+Equipment Support	In-kind sponsorship
+Our Partners
+
+Describe 3 types of partnerships with icons or soft illustrations:
+
+Funding Partners: Sponsor programs, materials, or logistics.
+
+Skill Partners: Experts who train or mentor participants.
+
+Community Partners: Local leaders and schools who help mobilize participants.
+
+When visitors click “Partner With Us” or “Sponsor”, open a simple sign-up form that allows them to drop their Name, Email, and Message/Interest area (Sponsorship, Skill, or Community partnership) — all submissions should be sent to wholegreenfoundation@gmail.com
+.
+
+Long-Term Goal – The Community Incubation Hub
+
+Present the vision for a permanent training hub in Ise-Ekiti — a creative, eco-friendly space for continuous tech and craft empowerment, mentorship, and innovation opportunities.
+Invite readers to reach out to learn how to be part of this dream.
+
+Founder & Director Section
+
+Funmilayo Ayeni – Founder & Executive Director
+Short bio: “A visionary leader passionate about creating opportunities for underserved communities through innovation, training, and creative empowerment.”
+
+Director of Events – Include short professional bio and photo.
+
+Call to Action
+
+Centered quote section:
+
+“Join us in Flipping the Margin — turning hidden potential into visible progress.”
+
+Buttons:
+Sponsor | Partner | Donate | Volunteer
+
+When users click Sponsor, Partner, or Volunteer, open a popup form where they can:
+
+Enter Full Name
+
+Enter Email
+
+Select Interest (Sponsor / Partner / Volunteer)
+
+Write a short message
+Submissions should go directly to wholegreenfoundation@gmail.com
+.
+
+Contact Section
+
+📧 wholegreenfoundation@gmail.com
+
+📞 07026827919
+🌍 @WholegreenFoundation
+
+Include a simple contact form:
+
+Full Name
+
+Email
+
+Message
+(Sends submissions to wholegreenfoundation@gmail.com
+)
+
+Style Guidelines
+
+Minimalist and nature-inspired
+
+Soft spacing, smooth scroll
+
+Add community image to visually represent empowerment and unity
+
+Gentle fade-in animations for all sections
+
+Tone: Hopeful, inclusive, and community-driven
